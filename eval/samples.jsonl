@@ -1,0 +1,3 @@
+{"notes": "Today we cast the ground floor columns. 6 masons, 10 labourers. We use 45 bags of cement. Rain stop us for two hours. No accident.", "expected": {"work_done": ["column"], "labour": ["6", "10"], "materials": ["45"], "delays": ["rain"], "safety": ["no"]}}
+{"notes": "Oga, we don finish blockwork for first floor. Na 4 bricklayer come. Block no reach, supplier never deliver, so work slow. One boy wound im hand small.", "expected": {"work_done": ["block"], "labour": ["4"], "delays": ["deliver"], "safety": ["hand"]}}
+{"notes": "Excavation for foundation continued with one excavator. Sunny all day. Tomorrow we go start blinding.", "expected": {"work_done": ["excavat"], "equipment": ["excavator"], "weather": ["sunny"], "next_steps": ["blinding"]}}
